@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 220 20% 20%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 220 20% 20%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 220 20% 20%;
+
+    --primary: 207 72% 42%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 220 25% 18%;
+    --secondary-foreground: 0 0% 100%;
+
+    --muted: 220 15% 96%;
+    --muted-foreground: 220 12% 30%;
+
+    --accent: 35 40% 58%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 220 15% 91%;
+    --input: 220 15% 91%;
+    --ring: 207 72% 42%;
+
+    --radius: 0.5rem;
+
+    /* Custom tokens */
+    --hero-overlay: 220 25% 18%;
+    --section-alt: 220 20% 97%;
+    --gold-accent: 35 40% 58%;
+    --divider: 220 15% 90%;
+    --cream: 40 30% 97%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+
+    --font-serif: 'Cormorant Garamond', Georgia, serif;
+    --font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .section-padding {
+    @apply py-24 md:py-32 lg:py-40 px-6 md:px-12 lg:px-20;
+  }
+
+  .section-alt {
+    background-color: hsl(var(--section-alt));
+  }
+
+  .section-cream {
+    background-color: hsl(var(--cream));
+  }
+
+  .container-luxury {
+    @apply max-w-7xl mx-auto;
+  }
+
+  .heading-display {
+    font-family: var(--font-serif);
+    @apply text-5xl md:text-6xl lg:text-7xl xl:text-8xl font-light leading-[0.95] tracking-tight;
+    color: hsl(var(--secondary));
+  }
+
+  .heading-section {
+    font-family: var(--font-serif);
+    @apply text-3xl md:text-4xl lg:text-5xl xl:text-6xl font-light leading-[1.05];
+    color: hsl(var(--secondary));
+  }
+
+  .heading-sub {
+    font-family: var(--font-sans);
+    @apply text-xs md:text-sm uppercase tracking-[0.3em] font-medium;
+    color: hsl(var(--primary));
+  }
+
+  .body-text {
+    font-family: var(--font-sans);
+    @apply text-sm md:text-base leading-[1.8] font-normal;
+    color: hsl(var(--muted-foreground));
+  }
+
+  .divider-thin {
+    @apply w-12 h-[1px];
+    background-color: hsl(var(--gold-accent));
+  }
+
+  .divider-gold {
+    @apply w-12 h-[1px] mx-auto;
+    background-color: hsl(var(--gold-accent));
+  }
+
+  .card-luxury {
+    @apply bg-card overflow-hidden transition-all duration-700;
+  }
+
+  .card-luxury:hover {
+    box-shadow: 0 20px 60px -15px hsl(var(--secondary) / 0.1);
+  }
+
+  /* Fade-in animation for scroll */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  }
+
+  .fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .fade-up-delay-1 { transition-delay: 0.15s; }
+  .fade-up-delay-2 { transition-delay: 0.3s; }
+  .fade-up-delay-3 { transition-delay: 0.45s; }
+  .fade-up-delay-4 { transition-delay: 0.6s; }
+  .fade-up-delay-5 { transition-delay: 0.75s; }
+
+  /* Mobile sticky CTA */
+  .mobile-cta-bar {
+    @apply fixed bottom-0 left-0 right-0 z-50 flex md:hidden;
+    background-color: hsl(var(--secondary));
+  }
+}
