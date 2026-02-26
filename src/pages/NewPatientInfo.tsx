@@ -2,6 +2,7 @@ import Layout from "@/components/Layout";
 import PageHeader from "@/components/PageHeader";
 import { useFadeIn } from "@/hooks/use-fade-in";
 import { FileText, ClipboardList, Clock, CreditCard, Stethoscope, AlertTriangle, Download } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const checklist = [
   "Photo ID (driver's license or passport)",
@@ -143,14 +144,12 @@ const NewPatientInfo = () => {
               <div className="fade-up bg-muted/30 rounded-lg p-8 md:p-12 border border-border">
                 <h3 className="font-serif text-xl font-medium text-secondary mb-4">Request Your Appointment Online</h3>
                 <p className="body-text text-sm mb-6">Ready to schedule? Click below to fill out our online appointment request form.</p>
-                <a
-                  href="https://www.infinityfootandankle.com/request-an-appointment/"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  to="/request-an-appointment"
                   className="inline-block px-8 py-3 bg-primary text-primary-foreground text-sm font-sans font-semibold rounded-full hover:bg-primary/90 transition-all duration-300"
                 >
                   Request Appointment →
-                </a>
+                </Link>
               </div>
             </div>
           </div>

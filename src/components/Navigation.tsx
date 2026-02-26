@@ -16,7 +16,7 @@ const navLinks = [
   { label: "Services", href: "/services" },
   { label: "Conditions", href: "/conditions" },
   { label: "Cash Pay", href: "/cash-pay" },
-  { label: "Surgery", href: "/services" },
+  { label: "Surgery", href: "/surgery" },
   {
     label: "New Patients",
     href: "#",
@@ -168,17 +168,15 @@ const Navigation = () => {
 
         {/* Right Side: CTA + Mobile Menu */}
         <div className="flex items-center gap-3 md:gap-5">
-          <a
-            href="https://www.infinityfootandankle.com/request-an-appointment/"
-            target="_blank"
-            rel="noopener noreferrer"
+          <Link
+            to="/request-an-appointment"
             className={`hidden md:inline-block text-[11px] font-sans font-medium uppercase tracking-[0.12em] transition-all duration-300 ${scrolled
               ? "px-5 py-2 bg-primary text-primary-foreground hover:bg-primary/90 rounded-full"
               : "px-6 py-2.5 border border-primary-foreground/40 text-primary-foreground hover:bg-primary-foreground/10"
               }`}
           >
             Schedule Appointment
-          </a>
+          </Link>
 
           {/* Mobile hamburger */}
           <button

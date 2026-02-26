@@ -21,6 +21,8 @@ import DeSoto from "./pages/locations/DeSoto";
 import Dallas from "./pages/locations/Dallas";
 import Sunnyvale from "./pages/locations/Sunnyvale";
 import PrivacyPolicy from "./pages/PrivacyPolicy";
+import RequestAppointment from "./pages/RequestAppointment";
+import Surgery from "./pages/Surgery";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -34,7 +36,7 @@ const App = () => (
         <BrowserRouter>
           <Routes>
             <Route path="/" element={<Index />} />
-            
+
             <Route path="/services" element={<Services />} />
             <Route path="/services/:serviceId" element={<ServiceDetail />} />
             <Route path="/conditions" element={<Conditions />} />
@@ -50,6 +52,8 @@ const App = () => (
             <Route path="/locations/dallas" element={<Dallas />} />
             <Route path="/locations/sunnyvale" element={<Sunnyvale />} />
             <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/request-an-appointment" element={<RequestAppointment />} />
+            <Route path="/surgery" element={<Surgery />} />
             <Route path="*" element={<NotFound />} />
           </Routes>
         </BrowserRouter>

@@ -2,6 +2,7 @@ import Layout from "@/components/Layout";
 import PageHeader from "@/components/PageHeader";
 import { useFadeIn } from "@/hooks/use-fade-in";
 import { MapPin, Clock, Mail } from "lucide-react";
+import { Link } from "react-router-dom";
 
 const Contact = () => {
   const ref = useFadeIn();
@@ -26,14 +27,12 @@ const Contact = () => {
               <div className="fade-up">
                 <h2 className="heading-section mb-6">Request an Appointment</h2>
                 <p className="body-text mb-8">Click the button below to schedule your appointment online through our patient portal.</p>
-                <a
-                  href="https://www.infinityfootandankle.com/request-an-appointment/"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <Link
+                  to="/request-an-appointment"
                   className="inline-block px-10 py-4 bg-primary text-primary-foreground text-sm font-sans font-semibold rounded-full hover:bg-primary/90 transition-all duration-300 mb-12"
                 >
                   Request an Appointment
-                </a>
+                </Link>
 
                 {/* Email */}
                 <div className="flex items-start gap-4 mb-8">

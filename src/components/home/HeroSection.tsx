@@ -87,7 +87,14 @@ const HeroSection = () => {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
             </svg>
           </span>
-          DeSoto · Dallas · Sunnyvale, TX
+          <span>
+            <a href="https://www.google.com/maps/place/Infinity+Foot+%26+Ankle+-+DeSoto/@32.642802,-96.882069,89366m/data=!3m1!1e3!4m6!3m5!1s0x864e91608ccfa62f:0xac3189bac34443ca!8m2!3d32.6428108!4d-96.8789563!16s%2Fg%2F1tfrxx7k?hl=en-US&entry=ttu" target="_blank" rel="noopener noreferrer" className="hover:text-primary-foreground transition-colors cursor-pointer">DeSoto</a>
+            {" · "}
+            <a href="https://www.google.com/maps/place/3500+Oak+Lawn+Ave+%23+380,+Dallas,+TX+75219,+USA/@32.811842,-96.805029,89196m/data=!3m1!1e3!4m6!3m5!1s0x864e9ece500ba4a7:0xbb11b68159d33fb6!8m2!3d32.8118421!4d-96.8050287!16s%2Fg%2F11qpmz7r4r?hl=en-US&entry=ttu" target="_blank" rel="noopener noreferrer" className="hover:text-primary-foreground transition-colors cursor-pointer">Dallas</a>
+            {" · "}
+            <a href="https://www.google.com/maps/place/490+US+Hwy+80+%23200,+Sunnyvale,+TX+75182" target="_blank" rel="noopener noreferrer" className="hover:text-primary-foreground transition-colors cursor-pointer">Sunnyvale</a>
+            , TX
+          </span>
         </div>
       </div>
     </section>
