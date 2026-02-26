@@ -34,7 +34,7 @@ const HeroSection = () => {
             </h2>
             <div className="flex flex-col sm:flex-row gap-4">
               <Link
-                to="/contact"
+                to="/request-an-appointment"
                 className="px-8 py-3.5 bg-primary text-primary-foreground text-xs font-sans font-medium uppercase tracking-[0.2em] hover:bg-primary/90 transition-all duration-300 text-center"
               >
                 Schedule Appointment

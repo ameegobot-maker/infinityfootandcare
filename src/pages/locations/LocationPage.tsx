@@ -104,7 +104,7 @@ const LocationPage = ({
                     Get Directions
                   </a>
                   <Link
-                    to="/contact"
+                    to="/request-an-appointment"
                     className="inline-flex items-center justify-center gap-2 px-6 py-3 border border-primary text-primary text-sm font-sans font-semibold rounded-full hover:bg-primary hover:text-primary-foreground transition-all duration-300"
                   >
                     Schedule Appointment

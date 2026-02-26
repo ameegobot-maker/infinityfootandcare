@@ -191,11 +191,10 @@ const Conditions = () => {
                 <a
                   key={letter}
                   href={availableLetters.has(letter) ? `#letter-${letter}` : undefined}
-                  className={`w-8 h-8 flex items-center justify-center rounded text-xs font-sans font-semibold transition-colors ${
-                    availableLetters.has(letter)
+                  className={`w-8 h-8 flex items-center justify-center rounded text-xs font-sans font-semibold transition-colors ${availableLetters.has(letter)
                       ? "text-primary hover:bg-primary hover:text-primary-foreground cursor-pointer"
                       : "text-muted-foreground/30 cursor-default"
-                  }`}
+                    }`}
                 >
                   {letter}
                 </a>
@@ -305,7 +304,7 @@ const Conditions = () => {
               Schedule an evaluation with our board-certified podiatrist in DeSoto, TX. Serving DeSoto, Dallas County, and South Dallas.
             </p>
             <Link
-              to="/contact"
+              to="/request-an-appointment"
               className="inline-block px-10 py-4 bg-primary text-primary-foreground text-sm font-sans font-semibold rounded-full hover:bg-primary/90 transition-all duration-300"
             >
               Schedule Appointment

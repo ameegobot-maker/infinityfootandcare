@@ -102,7 +102,7 @@ const ServiceDetail = () => {
 
                 {/* Schedule CTA */}
                 <Link
-                  to="/contact"
+                  to="/request-an-appointment"
                   className="inline-block px-8 py-3.5 bg-primary text-primary-foreground text-sm font-sans font-semibold rounded-full hover:bg-secondary transition-colors duration-300"
                 >
                   Schedule a Consultation
@@ -121,11 +121,10 @@ const ServiceDetail = () => {
                       <Link
                         key={s.id}
                         to={`/services/${s.id}`}
-                        className={`px-5 py-3 text-sm font-sans border-b border-border last:border-b-0 transition-colors duration-200 ${
-                          s.id === service.id
+                        className={`px-5 py-3 text-sm font-sans border-b border-border last:border-b-0 transition-colors duration-200 ${s.id === service.id
                             ? "bg-primary text-primary-foreground font-medium"
                             : "text-muted-foreground hover:bg-muted hover:text-foreground"
-                        }`}
+                          }`}
                       >
                         {s.title}
                       </Link>

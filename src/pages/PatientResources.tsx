@@ -35,7 +35,7 @@ const PatientResources = () => {
               <div className="p-8 rounded-lg border border-border text-center hover:border-primary/30 hover:shadow-md transition-all duration-300">
                 <h3 className="font-serif text-lg font-medium text-secondary mb-3">New Patients</h3>
                 <p className="body-text text-sm mb-6">Download forms and learn what to expect at your first visit.</p>
-                <Link to="/contact" className="text-sm font-sans font-semibold text-primary hover:text-secondary transition-colors">Get Started →</Link>
+                <Link to="/request-an-appointment" className="text-sm font-sans font-semibold text-primary hover:text-secondary transition-colors">Get Started →</Link>
               </div>
               <div className="p-8 rounded-lg border border-border text-center hover:border-primary/30 hover:shadow-md transition-all duration-300">
                 <h3 className="font-serif text-lg font-medium text-secondary mb-3">Insurance</h3>

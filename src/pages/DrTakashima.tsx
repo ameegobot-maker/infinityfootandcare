@@ -81,7 +81,7 @@ const DrTakashima = () => {
                 </div>
 
                 <Link
-                  to="/contact"
+                  to="/request-an-appointment"
                   className="inline-block px-8 py-3.5 bg-primary text-primary-foreground text-sm font-sans font-semibold rounded-full hover:bg-primary/90 transition-all duration-300"
                 >
                   Schedule with Dr. Takashima

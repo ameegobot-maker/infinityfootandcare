@@ -186,7 +186,7 @@ const CashPay = () => {
               Contact our office for more information about our cash-pay options.
             </p>
             <Link
-              to="/contact"
+              to="/request-an-appointment"
               className="inline-block px-10 py-4 bg-primary text-primary-foreground text-sm font-sans font-semibold rounded-full hover:bg-primary/90 transition-all duration-300"
             >
               Contact Us

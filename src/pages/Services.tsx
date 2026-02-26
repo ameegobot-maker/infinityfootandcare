@@ -52,7 +52,7 @@ const Services = () => {
         <section className="section-padding bg-secondary">
           <div className="container-luxury text-center fade-up">
             <h2 className="font-serif text-3xl md:text-4xl font-medium text-primary-foreground mb-6">Don't Wait — Get the Care You Deserve</h2>
-            <Link to="/contact" className="inline-block px-10 py-4 bg-primary text-primary-foreground text-sm font-sans font-semibold rounded-full hover:bg-primary/90 transition-all duration-300">Request Appointment</Link>
+            <Link to="/request-an-appointment" className="inline-block px-10 py-4 bg-primary text-primary-foreground text-sm font-sans font-semibold rounded-full hover:bg-primary/90 transition-all duration-300">Request Appointment</Link>
           </div>
         </section>
       </div>
