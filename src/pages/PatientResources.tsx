@@ -40,12 +40,12 @@ const PatientResources = () => {
               <div className="p-8 rounded-lg border border-border text-center hover:border-primary/30 hover:shadow-md transition-all duration-300">
                 <h3 className="font-serif text-lg font-medium text-secondary mb-3">Insurance</h3>
                 <p className="body-text text-sm mb-6">We accept most major insurance plans. Verify your coverage today.</p>
-                <a href="tel:+19722745708" className="text-sm font-sans font-semibold text-primary hover:text-secondary transition-colors">Call to Verify →</a>
+                <a href="tel:9722745708" className="text-sm font-sans font-semibold text-primary hover:text-secondary transition-colors">Call to Verify →</a>
               </div>
               <div className="p-8 rounded-lg border border-border text-center hover:border-primary/30 hover:shadow-md transition-all duration-300">
                 <h3 className="font-serif text-lg font-medium text-secondary mb-3">Payment Options</h3>
                 <p className="body-text text-sm mb-6">Cash, checks, and major credit cards accepted. Payment plans available.</p>
-                <a href="tel:+19722745708" className="text-sm font-sans font-semibold text-primary hover:text-secondary transition-colors">Learn More →</a>
+                <a href="tel:9722745708" className="text-sm font-sans font-semibold text-primary hover:text-secondary transition-colors">Learn More →</a>
               </div>
             </div>
 

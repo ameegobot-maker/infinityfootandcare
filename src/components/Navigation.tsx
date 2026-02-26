@@ -280,7 +280,7 @@ const Navigation = () => {
             }}
           >
             <a
-              href="tel:+19722745708"
+              href="tel:9722745708"
               className="flex items-center gap-2 text-xs font-sans uppercase tracking-[0.2em] text-secondary-foreground/60 hover:text-secondary-foreground transition-colors"
             >
               <Phone className="w-4 h-4" />

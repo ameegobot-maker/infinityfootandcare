@@ -123,7 +123,7 @@ const RequestAppointment = () => {
                                     If you need an appointment in the next 24 hours, please do not
                                     use this form. Please call our office at{" "}
                                     <a
-                                        href="tel:+19722745708"
+                                        href="tel:9722745708"
                                         className="underline hover:text-red-900 transition-colors inline-flex items-center gap-1"
                                     >
                                         <Phone className="w-3.5 h-3.5" />

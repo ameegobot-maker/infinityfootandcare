@@ -78,7 +78,7 @@ const Contact = () => {
                       <div>
                         <h3 className="font-sans font-semibold text-foreground mb-1">DeSoto Office <span className="text-xs text-primary font-medium">(Primary)</span></h3>
                         <p className="body-text text-sm">2611 Bolton Boone Dr<br />DeSoto, TX 75115</p>
-                        <a href="tel:+19722745708" className="body-text text-sm text-primary hover:text-secondary transition-colors">(972) 274-5708</a>
+                        <a href="tel:9722745708" className="body-text text-sm text-primary hover:text-secondary transition-colors">(972) 274-5708</a>
                       </div>
                     </div>
                     <div className="rounded-lg overflow-hidden border border-border shadow-sm">
@@ -93,7 +93,7 @@ const Contact = () => {
                       <div>
                         <h3 className="font-sans font-semibold text-foreground mb-1">Dallas Office</h3>
                         <p className="body-text text-sm">3500 Oaklawn Ave #380<br />Dallas, TX 75219</p>
-                        <a href="tel:+19722745708" className="body-text text-sm text-primary hover:text-secondary transition-colors">(972) 274-5708</a>
+                        <a href="tel:9722745708" className="body-text text-sm text-primary hover:text-secondary transition-colors">(972) 274-5708</a>
                       </div>
                     </div>
                     <div className="rounded-lg overflow-hidden border border-border shadow-sm">
@@ -108,7 +108,7 @@ const Contact = () => {
                       <div>
                         <h3 className="font-sans font-semibold text-foreground mb-1">Sunnyvale Office</h3>
                         <p className="body-text text-sm">490 US Highway 80 #200<br />Sunnyvale, TX 75182</p>
-                        <a href="tel:+19722745708" className="body-text text-sm text-primary hover:text-secondary transition-colors">(972) 274-5708</a>
+                        <a href="tel:9722745708" className="body-text text-sm text-primary hover:text-secondary transition-colors">(972) 274-5708</a>
                       </div>
                     </div>
                     <div className="rounded-lg overflow-hidden border border-border shadow-sm">

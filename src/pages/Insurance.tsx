@@ -100,7 +100,7 @@ const Insurance = () => {
             <h2 className="font-serif text-3xl md:text-4xl font-medium text-primary-foreground mb-6">Questions About Your Coverage?</h2>
             <p className="text-lg font-sans font-light text-primary-foreground/70 mb-10 max-w-lg mx-auto">Our staff is happy to help verify your insurance benefits before your appointment.</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a href="tel:+19722745708" className="inline-block px-10 py-4 bg-primary text-primary-foreground text-sm font-sans font-semibold rounded-full hover:bg-primary/90 transition-all duration-300">Call (972) 274-5708</a>
+              <a href="tel:9722745708" className="inline-block px-10 py-4 bg-primary text-primary-foreground text-sm font-sans font-semibold rounded-full hover:bg-primary/90 transition-all duration-300">Call (972) 274-5708</a>
               <Link to="/contact" className="inline-block px-10 py-4 border border-primary-foreground/30 text-primary-foreground text-sm font-sans font-semibold rounded-full hover:bg-primary-foreground/10 transition-all duration-300">Contact Us</Link>
             </div>
           </div>

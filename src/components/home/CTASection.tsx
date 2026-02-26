@@ -24,7 +24,7 @@ const CTASection = () => {
               Request Appointment
             </Link>
             <a
-              href="tel:+19722745708"
+              href="tel:9722745708"
               className="px-10 py-4 border border-secondary text-secondary text-xs font-sans font-medium uppercase tracking-[0.2em] hover:bg-secondary hover:text-secondary-foreground transition-all duration-300"
             >
               Call (972) 274-5708

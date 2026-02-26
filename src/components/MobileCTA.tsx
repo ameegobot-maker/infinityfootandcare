@@ -4,7 +4,7 @@ const MobileCTA = () => {
   return (
     <div className="mobile-cta-bar">
       <a
-        href="tel:+19722745708"
+        href="tel:9722745708"
         className="flex-1 flex items-center justify-center gap-2 py-4 text-secondary-foreground text-sm font-sans font-semibold border-r border-secondary-foreground/20"
       >
         <Phone className="w-4 h-4" />

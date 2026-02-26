@@ -43,7 +43,7 @@ const Footer = () => {
           <div className="lg:col-span-1">
             <img src={logo} alt="Infinity Foot & Ankle" className="h-16 w-auto mb-8 brightness-0 invert" />
             <div className="space-y-4">
-              <a href="tel:+19722745708" className="flex items-start gap-3 text-secondary-foreground/60 hover:text-secondary-foreground transition-colors">
+              <a href="tel:9722745708" className="flex items-start gap-3 text-secondary-foreground/60 hover:text-secondary-foreground transition-colors">
                 <Phone className="w-4 h-4 mt-0.5 shrink-0" strokeWidth={1.5} />
                 <span className="text-sm font-sans font-light">(972) 274-5708</span>
               </a>

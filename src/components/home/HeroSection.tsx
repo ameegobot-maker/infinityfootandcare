@@ -40,7 +40,7 @@ const HeroSection = () => {
                 Schedule Appointment
               </Link>
               <a
-                href="tel:+19722745708"
+                href="tel:9722745708"
                 className="px-8 py-3.5 border border-primary-foreground/30 text-primary-foreground text-xs font-sans font-medium uppercase tracking-[0.2em] hover:bg-primary-foreground/10 transition-all duration-300 text-center"
               >
                 Call (972) 274-5708
@@ -72,7 +72,7 @@ const HeroSection = () => {
           Online Scheduling
         </a>
         <a
-          href="tel:+19722745708"
+          href="tel:9722745708"
           className="flex items-center gap-3 text-xs font-sans uppercase tracking-[0.2em] text-primary-foreground/70 hover:text-primary-foreground transition-colors"
         >
           <span className="w-8 h-8 border border-primary-foreground/30 rounded-full flex items-center justify-center">
