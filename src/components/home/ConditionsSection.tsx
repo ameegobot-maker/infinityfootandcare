@@ -3,7 +3,7 @@ import { Link } from "react-router-dom";
 const conditions = [
   { name: "Bunions", href: "/conditions/bunions" },
   { name: "Hammertoes", href: "/conditions/hammertoes" },
-  { name: "Heel Pain", href: "/conditions/plantar-fasciitis" },
+  { name: "Heel Pain", href: "/conditions/heel-pain-nonsurgical" },
   { name: "Nail Fungus", href: "/conditions/nail-fungus" },
   { name: "Diabetic Feet", href: "/conditions/diabetic-feet" },
   { name: "Ankle Sprains", href: "/conditions/ankle-sprains" },
