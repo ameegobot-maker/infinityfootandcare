@@ -1,4 +1,4 @@
-import { useState, useRef, FormEvent } from "react";
+import { useState, useRef, useEffect, useCallback, FormEvent } from "react";
 import Layout from "@/components/Layout";
 import PageHeader from "@/components/PageHeader";
 import { useFadeIn } from "@/hooks/use-fade-in";
@@ -8,23 +8,70 @@ import { Phone } from "lucide-react";
 declare global {
     interface Window {
         grecaptcha: {
-            getResponse: () => string;
-            reset: () => void;
+            render: (container: HTMLElement, params: { sitekey: string }) => number;
+            getResponse: (widgetId?: number) => string;
+            reset: (widgetId?: number) => void;
+            ready: (callback: () => void) => void;
         };
     }
 }
 
+const RECAPTCHA_SITE_KEY = "6Lcumm4sAAAAAEI4vmAao_yJkshUO8Y3FppOTc0A";
+
 const RequestAppointment = () => {
     const ref = useFadeIn();
     const formRef = useRef<HTMLFormElement>(null);
+    const recaptchaRef = useRef<HTMLDivElement>(null);
+    const recaptchaWidgetId = useRef<number | null>(null);
     const [submitted, setSubmitted] = useState(false);
     const [submitting, setSubmitting] = useState(false);
+
+    // Render reCAPTCHA explicitly when script is ready
+    const renderRecaptcha = useCallback(() => {
+        if (
+            recaptchaRef.current &&
+            window.grecaptcha &&
+            window.grecaptcha.render &&
+            recaptchaWidgetId.current === null
+        ) {
+            try {
+                recaptchaWidgetId.current = window.grecaptcha.render(recaptchaRef.current, {
+                    sitekey: RECAPTCHA_SITE_KEY,
+                });
+            } catch {
+                // Already rendered, ignore
+            }
+        }
+    }, []);
+
+    useEffect(() => {
+        // Wait for grecaptcha to be ready
+        const checkRecaptcha = () => {
+            if (window.grecaptcha && window.grecaptcha.render) {
+                renderRecaptcha();
+            } else {
+                // Retry after a short delay
+                setTimeout(checkRecaptcha, 500);
+            }
+        };
+        checkRecaptcha();
+
+        return () => {
+            recaptchaWidgetId.current = null;
+        };
+    }, [renderRecaptcha]);
 
     const handleSubmit = async (e: FormEvent) => {
         e.preventDefault();
 
         // Check reCAPTCHA
-        const recaptchaResponse = window.grecaptcha?.getResponse();
+        let recaptchaResponse = "";
+        try {
+            recaptchaResponse = window.grecaptcha?.getResponse(recaptchaWidgetId.current ?? undefined) || "";
+        } catch {
+            // grecaptcha not available
+        }
+
         if (!recaptchaResponse) {
             alert("Please verify that you are not a robot.");
             return;
@@ -34,6 +81,7 @@ const RequestAppointment = () => {
 
         try {
             const formData = new FormData(formRef.current!);
+            formData.set("g-recaptcha-response", recaptchaResponse);
             await fetch("https://fastapi.ameegolabs.com/webhook/infinityfoot-ankle", {
                 method: "POST",
                 body: formData,
@@ -55,11 +103,6 @@ const RequestAppointment = () => {
                     name="description"
                     content="Schedule your appointment with Infinity Foot & Ankle. Fill out our online form and our team will contact you to confirm."
                 />
-                <script
-                    src="https://www.google.com/recaptcha/api.js"
-                    async
-                    defer
-                ></script>
             </Helmet>
             <div ref={ref}>
                 <PageHeader
@@ -397,10 +440,7 @@ const RequestAppointment = () => {
 
                                     {/* reCAPTCHA */}
                                     <div>
-                                        <div
-                                            className="g-recaptcha"
-                                            data-sitekey="6Lcumm4sAAAAAEI4vmAao_yJkshUO8Y3FppOTc0A"
-                                        ></div>
+                                        <div ref={recaptchaRef}></div>
                                     </div>
 
                                     {/* Submit Button */}
