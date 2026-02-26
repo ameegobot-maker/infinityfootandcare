@@ -135,7 +135,7 @@ const RequestAppointment = () => {
 
                             {/* Thank You Message */}
                             {submitted ? (
-                                <div className="fade-up text-center py-20">
+                                <div className="text-center py-20 animate-fade-in">
                                     <h2 className="font-serif text-3xl md:text-4xl font-medium text-primary mb-6">
                                         Appointment Request Received
                                     </h2>
