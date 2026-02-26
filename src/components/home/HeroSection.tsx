@@ -58,8 +58,10 @@ const HeroSection = () => {
 
       {/* Bottom Action Bar */}
       <div className="absolute bottom-0 left-0 right-0 hidden md:flex items-center justify-between px-8 xl:px-16 py-4 bg-secondary/80 backdrop-blur-sm border-t border-primary-foreground/10">
-        <Link
-          to="/contact"
+        <a
+          href="https://easypay5.com/swidgetR101/?m=tNCIAY/mz4lSDoNIEG8lvLeYBFcDDXsrH+TYKVLyMQrVS60DknFJJ02sLBrRqG9TuhJDpAGawU1JMKd64H6230pMpaAFM1dWI+WoBfxuBx0=&i=bhReW/HTLDU=&EINDEX=100"
+          target="_blank"
+          rel="noopener noreferrer"
           className="flex items-center gap-3 text-xs font-sans uppercase tracking-[0.2em] text-primary-foreground/70 hover:text-primary-foreground transition-colors"
         >
           <span className="w-8 h-8 border border-primary-foreground/30 rounded-full flex items-center justify-center">
@@ -68,7 +70,7 @@ const HeroSection = () => {
             </svg>
           </span>
           Online Scheduling
-        </Link>
+        </a>
         <a
           href="tel:+19722745708"
           className="flex items-center gap-3 text-xs font-sans uppercase tracking-[0.2em] text-primary-foreground/70 hover:text-primary-foreground transition-colors"

@@ -5,14 +5,14 @@ const conditions = [
   { name: "Hammertoes", href: "/conditions/hammertoes" },
   { name: "Heel Pain", href: "/conditions/plantar-fasciitis" },
   { name: "Nail Fungus", href: "/conditions/nail-fungus" },
-  { name: "Diabetic Feet", href: "/conditions/charcot-foot" },
+  { name: "Diabetic Feet", href: "/conditions/diabetic-feet" },
   { name: "Ankle Sprains", href: "/conditions/ankle-sprains" },
   { name: "Athlete's Foot", href: "/conditions/athletes-foot" },
   { name: "Flat Feet", href: "/conditions/flat-feet" },
   { name: "Gout", href: "/conditions/gout" },
   { name: "Ingrown Toenails", href: "/conditions/ingrown-toenails" },
   { name: "Plantar Fasciitis", href: "/conditions/plantar-fasciitis" },
-  { name: "Neuropathy", href: "/conditions/peripheral-neuropathy" },
+  { name: "Neuropathy", href: "/conditions/neuropathy" },
 ];
 
 const ConditionsSection = () => {
@@ -28,7 +28,7 @@ const ConditionsSection = () => {
             </h2>
             <div className="divider-thin mb-8" />
             <p className="body-text mb-10 max-w-md">
-              Our doctors are trained to treat common foot ailments from fungal infections 
+              Our doctors are trained to treat common foot ailments from fungal infections
               and toenail issues to complex conditions such as flatfeet, sports injuries, and fractures.
             </p>
             <Link
