@@ -92,6 +92,21 @@ const CashPay = () => {
           ]}
         />
 
+        {/* Vaporox CTA */}
+        <section className="section-padding">
+          <div className="container-luxury text-center fade-up">
+            <p className="heading-sub mb-4">Innovation</p>
+            <h2 className="heading-section mb-6">The New Standard in Wound Care</h2>
+            <div className="divider-thin mb-6" />
+            <p className="body-text max-w-lg mx-auto mb-8">
+              Next-generation patented and FDA-cleared technology. Now available at our clinic.
+            </p>
+            <a href="https://vaporox.com/for-patients" target="_blank" rel="noopener noreferrer">
+              <img src={vaporox} alt="VapoRox Wound Care" className="h-20 w-auto mx-auto hover:opacity-80 transition-opacity" />
+            </a>
+          </div>
+        </section>
+
         {/* Standard Pricing */}
         <section className="section-padding">
           <div className="container-luxury max-w-4xl">
@@ -161,20 +176,7 @@ const CashPay = () => {
           </div>
         </section>
 
-        {/* Vaporox CTA */}
-        <section className="section-padding">
-          <div className="container-luxury text-center fade-up">
-            <p className="heading-sub mb-4">Innovation</p>
-            <h2 className="heading-section mb-6">The New Standard in Wound Care</h2>
-            <div className="divider-thin mb-6" />
-            <p className="body-text max-w-lg mx-auto mb-8">
-              Next-generation patented and FDA-cleared technology. Now available at our clinic.
-            </p>
-            <a href="https://vaporox.com/for-patients" target="_blank" rel="noopener noreferrer">
-              <img src={vaporox} alt="VapoRox Wound Care" className="h-20 w-auto mx-auto hover:opacity-80 transition-opacity" />
-            </a>
-          </div>
-        </section>
+
 
         {/* CTA */}
         <section className="section-padding bg-secondary">

@@ -22,6 +22,7 @@ const navLinks = [
     href: "#",
     children: [
       { label: "New Patient Info", href: "/new-patient-information" },
+      { label: "New Patient Forms", href: "/new-patient-forms" },
       { label: "Insurance", href: "/insurance" },
       { label: "Patient Resources", href: "/patient-resources" },
     ],

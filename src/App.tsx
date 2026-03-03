@@ -13,6 +13,7 @@ import ConditionDetail from "./pages/ConditionDetail";
 import Contact from "./pages/Contact";
 import PatientResources from "./pages/PatientResources";
 import NewPatientInfo from "./pages/NewPatientInfo";
+import NewPatientForms from "./pages/NewPatientForms";
 import Insurance from "./pages/Insurance";
 import CashPay from "./pages/CashPay";
 import DrTakashima from "./pages/DrTakashima";
@@ -44,6 +45,7 @@ const App = () => (
             <Route path="/contact" element={<Contact />} />
             <Route path="/patient-resources" element={<PatientResources />} />
             <Route path="/new-patient-information" element={<NewPatientInfo />} />
+            <Route path="/new-patient-forms" element={<NewPatientForms />} />
             <Route path="/insurance" element={<Insurance />} />
             <Route path="/cash-pay" element={<CashPay />} />
             <Route path="/dr-shiori-takashima" element={<DrTakashima />} />
